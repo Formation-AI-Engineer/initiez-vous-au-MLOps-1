@@ -1,0 +1,1659 @@
+[
+  {
+    "file": "application_train.csv",
+    "size_mb": 166.1,
+    "shape": {
+      "rows": 307511,
+      "cols": 122
+    },
+    "memory_mb": 562.8,
+    "dtypes": {
+      "float64": 65,
+      "int64": 41,
+      "object": 16
+    },
+    "id_columns": [
+      "SK_ID_CURR"
+    ],
+    "duplicates_total": 0,
+    "n_object_cols": 16,
+    "n_numeric_cols": 106,
+    "columns": [
+      "SK_ID_CURR",
+      "TARGET",
+      "NAME_CONTRACT_TYPE",
+      "CODE_GENDER",
+      "FLAG_OWN_CAR",
+      "FLAG_OWN_REALTY",
+      "CNT_CHILDREN",
+      "AMT_INCOME_TOTAL",
+      "AMT_CREDIT",
+      "AMT_ANNUITY",
+      "AMT_GOODS_PRICE",
+      "NAME_TYPE_SUITE",
+      "NAME_INCOME_TYPE",
+      "NAME_EDUCATION_TYPE",
+      "NAME_FAMILY_STATUS",
+      "NAME_HOUSING_TYPE",
+      "REGION_POPULATION_RELATIVE",
+      "DAYS_BIRTH",
+      "DAYS_EMPLOYED",
+      "DAYS_REGISTRATION",
+      "DAYS_ID_PUBLISH",
+      "OWN_CAR_AGE",
+      "FLAG_MOBIL",
+      "FLAG_EMP_PHONE",
+      "FLAG_WORK_PHONE",
+      "FLAG_CONT_MOBILE",
+      "FLAG_PHONE",
+      "FLAG_EMAIL",
+      "OCCUPATION_TYPE",
+      "CNT_FAM_MEMBERS",
+      "REGION_RATING_CLIENT",
+      "REGION_RATING_CLIENT_W_CITY",
+      "WEEKDAY_APPR_PROCESS_START",
+      "HOUR_APPR_PROCESS_START",
+      "REG_REGION_NOT_LIVE_REGION",
+      "REG_REGION_NOT_WORK_REGION",
+      "LIVE_REGION_NOT_WORK_REGION",
+      "REG_CITY_NOT_LIVE_CITY",
+      "REG_CITY_NOT_WORK_CITY",
+      "LIVE_CITY_NOT_WORK_CITY",
+      "ORGANIZATION_TYPE",
+      "EXT_SOURCE_1",
+      "EXT_SOURCE_2",
+      "EXT_SOURCE_3",
+      "APARTMENTS_AVG",
+      "BASEMENTAREA_AVG",
+      "YEARS_BEGINEXPLUATATION_AVG",
+      "YEARS_BUILD_AVG",
+      "COMMONAREA_AVG",
+      "ELEVATORS_AVG",
+      "ENTRANCES_AVG",
+      "FLOORSMAX_AVG",
+      "FLOORSMIN_AVG",
+      "LANDAREA_AVG",
+      "LIVINGAPARTMENTS_AVG",
+      "LIVINGAREA_AVG",
+      "NONLIVINGAPARTMENTS_AVG",
+      "NONLIVINGAREA_AVG",
+      "APARTMENTS_MODE",
+      "BASEMENTAREA_MODE",
+      "YEARS_BEGINEXPLUATATION_MODE",
+      "YEARS_BUILD_MODE",
+      "COMMONAREA_MODE",
+      "ELEVATORS_MODE",
+      "ENTRANCES_MODE",
+      "FLOORSMAX_MODE",
+      "FLOORSMIN_MODE",
+      "LANDAREA_MODE",
+      "LIVINGAPARTMENTS_MODE",
+      "LIVINGAREA_MODE",
+      "NONLIVINGAPARTMENTS_MODE",
+      "NONLIVINGAREA_MODE",
+      "APARTMENTS_MEDI",
+      "BASEMENTAREA_MEDI",
+      "YEARS_BEGINEXPLUATATION_MEDI",
+      "YEARS_BUILD_MEDI",
+      "COMMONAREA_MEDI",
+      "ELEVATORS_MEDI",
+      "ENTRANCES_MEDI",
+      "FLOORSMAX_MEDI",
+      "FLOORSMIN_MEDI",
+      "LANDAREA_MEDI",
+      "LIVINGAPARTMENTS_MEDI",
+      "LIVINGAREA_MEDI",
+      "NONLIVINGAPARTMENTS_MEDI",
+      "NONLIVINGAREA_MEDI",
+      "FONDKAPREMONT_MODE",
+      "HOUSETYPE_MODE",
+      "TOTALAREA_MODE",
+      "WALLSMATERIAL_MODE",
+      "EMERGENCYSTATE_MODE",
+      "OBS_30_CNT_SOCIAL_CIRCLE",
+      "DEF_30_CNT_SOCIAL_CIRCLE",
+      "OBS_60_CNT_SOCIAL_CIRCLE",
+      "DEF_60_CNT_SOCIAL_CIRCLE",
+      "DAYS_LAST_PHONE_CHANGE",
+      "FLAG_DOCUMENT_2",
+      "FLAG_DOCUMENT_3",
+      "FLAG_DOCUMENT_4",
+      "FLAG_DOCUMENT_5",
+      "FLAG_DOCUMENT_6",
+      "FLAG_DOCUMENT_7",
+      "FLAG_DOCUMENT_8",
+      "FLAG_DOCUMENT_9",
+      "FLAG_DOCUMENT_10",
+      "FLAG_DOCUMENT_11",
+      "FLAG_DOCUMENT_12",
+      "FLAG_DOCUMENT_13",
+      "FLAG_DOCUMENT_14",
+      "FLAG_DOCUMENT_15",
+      "FLAG_DOCUMENT_16",
+      "FLAG_DOCUMENT_17",
+      "FLAG_DOCUMENT_18",
+      "FLAG_DOCUMENT_19",
+      "FLAG_DOCUMENT_20",
+      "FLAG_DOCUMENT_21",
+      "AMT_REQ_CREDIT_BUREAU_HOUR",
+      "AMT_REQ_CREDIT_BUREAU_DAY",
+      "AMT_REQ_CREDIT_BUREAU_WEEK",
+      "AMT_REQ_CREDIT_BUREAU_MON",
+      "AMT_REQ_CREDIT_BUREAU_QRT",
+      "AMT_REQ_CREDIT_BUREAU_YEAR"
+    ],
+    "duplicates_on_id_cols": 0,
+    "missing_top15": [
+      {
+        "index": "COMMONAREA_MEDI",
+        "n_missing": 214865,
+        "pct_missing": 69.87
+      },
+      {
+        "index": "COMMONAREA_MODE",
+        "n_missing": 214865,
+        "pct_missing": 69.87
+      },
+      {
+        "index": "COMMONAREA_AVG",
+        "n_missing": 214865,
+        "pct_missing": 69.87
+      },
+      {
+        "index": "NONLIVINGAPARTMENTS_MODE",
+        "n_missing": 213514,
+        "pct_missing": 69.43
+      },
+      {
+        "index": "NONLIVINGAPARTMENTS_MEDI",
+        "n_missing": 213514,
+        "pct_missing": 69.43
+      },
+      {
+        "index": "NONLIVINGAPARTMENTS_AVG",
+        "n_missing": 213514,
+        "pct_missing": 69.43
+      },
+      {
+        "index": "FONDKAPREMONT_MODE",
+        "n_missing": 210295,
+        "pct_missing": 68.39
+      },
+      {
+        "index": "LIVINGAPARTMENTS_AVG",
+        "n_missing": 210199,
+        "pct_missing": 68.35
+      },
+      {
+        "index": "LIVINGAPARTMENTS_MEDI",
+        "n_missing": 210199,
+        "pct_missing": 68.35
+      },
+      {
+        "index": "LIVINGAPARTMENTS_MODE",
+        "n_missing": 210199,
+        "pct_missing": 68.35
+      },
+      {
+        "index": "FLOORSMIN_MEDI",
+        "n_missing": 208642,
+        "pct_missing": 67.85
+      },
+      {
+        "index": "FLOORSMIN_MODE",
+        "n_missing": 208642,
+        "pct_missing": 67.85
+      },
+      {
+        "index": "FLOORSMIN_AVG",
+        "n_missing": 208642,
+        "pct_missing": 67.85
+      },
+      {
+        "index": "YEARS_BUILD_MODE",
+        "n_missing": 204488,
+        "pct_missing": 66.5
+      },
+      {
+        "index": "YEARS_BUILD_MEDI",
+        "n_missing": 204488,
+        "pct_missing": 66.5
+      }
+    ],
+    "n_cols_with_missing": 67,
+    "categorical_unique": [
+      {
+        "column": "ORGANIZATION_TYPE",
+        "n_unique": 58
+      },
+      {
+        "column": "OCCUPATION_TYPE",
+        "n_unique": 18
+      },
+      {
+        "column": "NAME_INCOME_TYPE",
+        "n_unique": 8
+      },
+      {
+        "column": "NAME_TYPE_SUITE",
+        "n_unique": 7
+      },
+      {
+        "column": "WALLSMATERIAL_MODE",
+        "n_unique": 7
+      },
+      {
+        "column": "WEEKDAY_APPR_PROCESS_START",
+        "n_unique": 7
+      },
+      {
+        "column": "NAME_FAMILY_STATUS",
+        "n_unique": 6
+      },
+      {
+        "column": "NAME_HOUSING_TYPE",
+        "n_unique": 6
+      },
+      {
+        "column": "NAME_EDUCATION_TYPE",
+        "n_unique": 5
+      },
+      {
+        "column": "FONDKAPREMONT_MODE",
+        "n_unique": 4
+      },
+      {
+        "column": "HOUSETYPE_MODE",
+        "n_unique": 3
+      },
+      {
+        "column": "CODE_GENDER",
+        "n_unique": 3
+      },
+      {
+        "column": "FLAG_OWN_CAR",
+        "n_unique": 2
+      },
+      {
+        "column": "NAME_CONTRACT_TYPE",
+        "n_unique": 2
+      },
+      {
+        "column": "FLAG_OWN_REALTY",
+        "n_unique": 2
+      },
+      {
+        "column": "EMERGENCYSTATE_MODE",
+        "n_unique": 2
+      }
+    ],
+    "numeric_describe_sample": [
+      {
+        "column": "SK_ID_CURR",
+        "count": 307511.0,
+        "mean": 278180.519,
+        "std": 102790.175,
+        "min": 100002.0,
+        "max": 456255.0
+      },
+      {
+        "column": "TARGET",
+        "count": 307511.0,
+        "mean": 0.081,
+        "std": 0.272,
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "column": "CNT_CHILDREN",
+        "count": 307511.0,
+        "mean": 0.417,
+        "std": 0.722,
+        "min": 0.0,
+        "max": 19.0
+      },
+      {
+        "column": "AMT_INCOME_TOTAL",
+        "count": 307511.0,
+        "mean": 168797.919,
+        "std": 237123.146,
+        "min": 25650.0,
+        "max": 117000000.0
+      },
+      {
+        "column": "AMT_CREDIT",
+        "count": 307511.0,
+        "mean": 599026.0,
+        "std": 402490.777,
+        "min": 45000.0,
+        "max": 4050000.0
+      },
+      {
+        "column": "AMT_ANNUITY",
+        "count": 307499.0,
+        "mean": 27108.574,
+        "std": 14493.737,
+        "min": 1615.5,
+        "max": 258025.5
+      },
+      {
+        "column": "AMT_GOODS_PRICE",
+        "count": 307233.0,
+        "mean": 538396.207,
+        "std": 369446.461,
+        "min": 40500.0,
+        "max": 4050000.0
+      },
+      {
+        "column": "REGION_POPULATION_RELATIVE",
+        "count": 307511.0,
+        "mean": 0.021,
+        "std": 0.014,
+        "min": 0.0,
+        "max": 0.073
+      },
+      {
+        "column": "DAYS_BIRTH",
+        "count": 307511.0,
+        "mean": -16036.995,
+        "std": 4363.989,
+        "min": -25229.0,
+        "max": -7489.0
+      },
+      {
+        "column": "DAYS_EMPLOYED",
+        "count": 307511.0,
+        "mean": 63815.046,
+        "std": 141275.767,
+        "min": -17912.0,
+        "max": 365243.0
+      }
+    ]
+  },
+  {
+    "file": "application_test.csv",
+    "size_mb": 26.6,
+    "shape": {
+      "rows": 48744,
+      "cols": 121
+    },
+    "memory_mb": 88.9,
+    "dtypes": {
+      "float64": 65,
+      "int64": 40,
+      "object": 16
+    },
+    "id_columns": [
+      "SK_ID_CURR"
+    ],
+    "duplicates_total": 0,
+    "n_object_cols": 16,
+    "n_numeric_cols": 105,
+    "columns": [
+      "SK_ID_CURR",
+      "NAME_CONTRACT_TYPE",
+      "CODE_GENDER",
+      "FLAG_OWN_CAR",
+      "FLAG_OWN_REALTY",
+      "CNT_CHILDREN",
+      "AMT_INCOME_TOTAL",
+      "AMT_CREDIT",
+      "AMT_ANNUITY",
+      "AMT_GOODS_PRICE",
+      "NAME_TYPE_SUITE",
+      "NAME_INCOME_TYPE",
+      "NAME_EDUCATION_TYPE",
+      "NAME_FAMILY_STATUS",
+      "NAME_HOUSING_TYPE",
+      "REGION_POPULATION_RELATIVE",
+      "DAYS_BIRTH",
+      "DAYS_EMPLOYED",
+      "DAYS_REGISTRATION",
+      "DAYS_ID_PUBLISH",
+      "OWN_CAR_AGE",
+      "FLAG_MOBIL",
+      "FLAG_EMP_PHONE",
+      "FLAG_WORK_PHONE",
+      "FLAG_CONT_MOBILE",
+      "FLAG_PHONE",
+      "FLAG_EMAIL",
+      "OCCUPATION_TYPE",
+      "CNT_FAM_MEMBERS",
+      "REGION_RATING_CLIENT",
+      "REGION_RATING_CLIENT_W_CITY",
+      "WEEKDAY_APPR_PROCESS_START",
+      "HOUR_APPR_PROCESS_START",
+      "REG_REGION_NOT_LIVE_REGION",
+      "REG_REGION_NOT_WORK_REGION",
+      "LIVE_REGION_NOT_WORK_REGION",
+      "REG_CITY_NOT_LIVE_CITY",
+      "REG_CITY_NOT_WORK_CITY",
+      "LIVE_CITY_NOT_WORK_CITY",
+      "ORGANIZATION_TYPE",
+      "EXT_SOURCE_1",
+      "EXT_SOURCE_2",
+      "EXT_SOURCE_3",
+      "APARTMENTS_AVG",
+      "BASEMENTAREA_AVG",
+      "YEARS_BEGINEXPLUATATION_AVG",
+      "YEARS_BUILD_AVG",
+      "COMMONAREA_AVG",
+      "ELEVATORS_AVG",
+      "ENTRANCES_AVG",
+      "FLOORSMAX_AVG",
+      "FLOORSMIN_AVG",
+      "LANDAREA_AVG",
+      "LIVINGAPARTMENTS_AVG",
+      "LIVINGAREA_AVG",
+      "NONLIVINGAPARTMENTS_AVG",
+      "NONLIVINGAREA_AVG",
+      "APARTMENTS_MODE",
+      "BASEMENTAREA_MODE",
+      "YEARS_BEGINEXPLUATATION_MODE",
+      "YEARS_BUILD_MODE",
+      "COMMONAREA_MODE",
+      "ELEVATORS_MODE",
+      "ENTRANCES_MODE",
+      "FLOORSMAX_MODE",
+      "FLOORSMIN_MODE",
+      "LANDAREA_MODE",
+      "LIVINGAPARTMENTS_MODE",
+      "LIVINGAREA_MODE",
+      "NONLIVINGAPARTMENTS_MODE",
+      "NONLIVINGAREA_MODE",
+      "APARTMENTS_MEDI",
+      "BASEMENTAREA_MEDI",
+      "YEARS_BEGINEXPLUATATION_MEDI",
+      "YEARS_BUILD_MEDI",
+      "COMMONAREA_MEDI",
+      "ELEVATORS_MEDI",
+      "ENTRANCES_MEDI",
+      "FLOORSMAX_MEDI",
+      "FLOORSMIN_MEDI",
+      "LANDAREA_MEDI",
+      "LIVINGAPARTMENTS_MEDI",
+      "LIVINGAREA_MEDI",
+      "NONLIVINGAPARTMENTS_MEDI",
+      "NONLIVINGAREA_MEDI",
+      "FONDKAPREMONT_MODE",
+      "HOUSETYPE_MODE",
+      "TOTALAREA_MODE",
+      "WALLSMATERIAL_MODE",
+      "EMERGENCYSTATE_MODE",
+      "OBS_30_CNT_SOCIAL_CIRCLE",
+      "DEF_30_CNT_SOCIAL_CIRCLE",
+      "OBS_60_CNT_SOCIAL_CIRCLE",
+      "DEF_60_CNT_SOCIAL_CIRCLE",
+      "DAYS_LAST_PHONE_CHANGE",
+      "FLAG_DOCUMENT_2",
+      "FLAG_DOCUMENT_3",
+      "FLAG_DOCUMENT_4",
+      "FLAG_DOCUMENT_5",
+      "FLAG_DOCUMENT_6",
+      "FLAG_DOCUMENT_7",
+      "FLAG_DOCUMENT_8",
+      "FLAG_DOCUMENT_9",
+      "FLAG_DOCUMENT_10",
+      "FLAG_DOCUMENT_11",
+      "FLAG_DOCUMENT_12",
+      "FLAG_DOCUMENT_13",
+      "FLAG_DOCUMENT_14",
+      "FLAG_DOCUMENT_15",
+      "FLAG_DOCUMENT_16",
+      "FLAG_DOCUMENT_17",
+      "FLAG_DOCUMENT_18",
+      "FLAG_DOCUMENT_19",
+      "FLAG_DOCUMENT_20",
+      "FLAG_DOCUMENT_21",
+      "AMT_REQ_CREDIT_BUREAU_HOUR",
+      "AMT_REQ_CREDIT_BUREAU_DAY",
+      "AMT_REQ_CREDIT_BUREAU_WEEK",
+      "AMT_REQ_CREDIT_BUREAU_MON",
+      "AMT_REQ_CREDIT_BUREAU_QRT",
+      "AMT_REQ_CREDIT_BUREAU_YEAR"
+    ],
+    "duplicates_on_id_cols": 0,
+    "missing_top15": [
+      {
+        "index": "COMMONAREA_AVG",
+        "n_missing": 33495,
+        "pct_missing": 68.72
+      },
+      {
+        "index": "COMMONAREA_MODE",
+        "n_missing": 33495,
+        "pct_missing": 68.72
+      },
+      {
+        "index": "COMMONAREA_MEDI",
+        "n_missing": 33495,
+        "pct_missing": 68.72
+      },
+      {
+        "index": "NONLIVINGAPARTMENTS_AVG",
+        "n_missing": 33347,
+        "pct_missing": 68.41
+      },
+      {
+        "index": "NONLIVINGAPARTMENTS_MODE",
+        "n_missing": 33347,
+        "pct_missing": 68.41
+      },
+      {
+        "index": "NONLIVINGAPARTMENTS_MEDI",
+        "n_missing": 33347,
+        "pct_missing": 68.41
+      },
+      {
+        "index": "FONDKAPREMONT_MODE",
+        "n_missing": 32797,
+        "pct_missing": 67.28
+      },
+      {
+        "index": "LIVINGAPARTMENTS_MODE",
+        "n_missing": 32780,
+        "pct_missing": 67.25
+      },
+      {
+        "index": "LIVINGAPARTMENTS_AVG",
+        "n_missing": 32780,
+        "pct_missing": 67.25
+      },
+      {
+        "index": "LIVINGAPARTMENTS_MEDI",
+        "n_missing": 32780,
+        "pct_missing": 67.25
+      },
+      {
+        "index": "FLOORSMIN_MEDI",
+        "n_missing": 32466,
+        "pct_missing": 66.61
+      },
+      {
+        "index": "FLOORSMIN_AVG",
+        "n_missing": 32466,
+        "pct_missing": 66.61
+      },
+      {
+        "index": "FLOORSMIN_MODE",
+        "n_missing": 32466,
+        "pct_missing": 66.61
+      },
+      {
+        "index": "OWN_CAR_AGE",
+        "n_missing": 32312,
+        "pct_missing": 66.29
+      },
+      {
+        "index": "YEARS_BUILD_MODE",
+        "n_missing": 31818,
+        "pct_missing": 65.28
+      }
+    ],
+    "n_cols_with_missing": 64,
+    "categorical_unique": [
+      {
+        "column": "ORGANIZATION_TYPE",
+        "n_unique": 58
+      },
+      {
+        "column": "OCCUPATION_TYPE",
+        "n_unique": 18
+      },
+      {
+        "column": "NAME_INCOME_TYPE",
+        "n_unique": 7
+      },
+      {
+        "column": "NAME_TYPE_SUITE",
+        "n_unique": 7
+      },
+      {
+        "column": "WALLSMATERIAL_MODE",
+        "n_unique": 7
+      },
+      {
+        "column": "WEEKDAY_APPR_PROCESS_START",
+        "n_unique": 7
+      },
+      {
+        "column": "NAME_HOUSING_TYPE",
+        "n_unique": 6
+      },
+      {
+        "column": "NAME_FAMILY_STATUS",
+        "n_unique": 5
+      },
+      {
+        "column": "NAME_EDUCATION_TYPE",
+        "n_unique": 5
+      },
+      {
+        "column": "FONDKAPREMONT_MODE",
+        "n_unique": 4
+      },
+      {
+        "column": "HOUSETYPE_MODE",
+        "n_unique": 3
+      },
+      {
+        "column": "FLAG_OWN_REALTY",
+        "n_unique": 2
+      },
+      {
+        "column": "NAME_CONTRACT_TYPE",
+        "n_unique": 2
+      },
+      {
+        "column": "CODE_GENDER",
+        "n_unique": 2
+      },
+      {
+        "column": "FLAG_OWN_CAR",
+        "n_unique": 2
+      },
+      {
+        "column": "EMERGENCYSTATE_MODE",
+        "n_unique": 2
+      }
+    ],
+    "numeric_describe_sample": [
+      {
+        "column": "SK_ID_CURR",
+        "count": 48744.0,
+        "mean": 277796.676,
+        "std": 103169.547,
+        "min": 100001.0,
+        "max": 456250.0
+      },
+      {
+        "column": "CNT_CHILDREN",
+        "count": 48744.0,
+        "mean": 0.397,
+        "std": 0.709,
+        "min": 0.0,
+        "max": 20.0
+      },
+      {
+        "column": "AMT_INCOME_TOTAL",
+        "count": 48744.0,
+        "mean": 178431.806,
+        "std": 101522.592,
+        "min": 26941.5,
+        "max": 4410000.0
+      },
+      {
+        "column": "AMT_CREDIT",
+        "count": 48744.0,
+        "mean": 516740.436,
+        "std": 365397.004,
+        "min": 45000.0,
+        "max": 2245500.0
+      },
+      {
+        "column": "AMT_ANNUITY",
+        "count": 48720.0,
+        "mean": 29426.24,
+        "std": 16016.368,
+        "min": 2295.0,
+        "max": 180576.0
+      },
+      {
+        "column": "AMT_GOODS_PRICE",
+        "count": 48744.0,
+        "mean": 462618.84,
+        "std": 336710.215,
+        "min": 45000.0,
+        "max": 2245500.0
+      },
+      {
+        "column": "REGION_POPULATION_RELATIVE",
+        "count": 48744.0,
+        "mean": 0.021,
+        "std": 0.014,
+        "min": 0.0,
+        "max": 0.073
+      },
+      {
+        "column": "DAYS_BIRTH",
+        "count": 48744.0,
+        "mean": -16068.085,
+        "std": 4325.9,
+        "min": -25195.0,
+        "max": -7338.0
+      },
+      {
+        "column": "DAYS_EMPLOYED",
+        "count": 48744.0,
+        "mean": 67485.366,
+        "std": 144348.507,
+        "min": -17463.0,
+        "max": 365243.0
+      },
+      {
+        "column": "DAYS_REGISTRATION",
+        "count": 48744.0,
+        "mean": -4967.653,
+        "std": 3552.612,
+        "min": -23722.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "file": "bureau.csv",
+    "size_mb": 170.0,
+    "shape": {
+      "rows": 1716428,
+      "cols": 17
+    },
+    "memory_mb": 537.0,
+    "dtypes": {
+      "float64": 8,
+      "int64": 6,
+      "object": 3
+    },
+    "id_columns": [
+      "SK_ID_CURR",
+      "SK_ID_BUREAU"
+    ],
+    "duplicates_total": 0,
+    "n_object_cols": 3,
+    "n_numeric_cols": 14,
+    "columns": [
+      "SK_ID_CURR",
+      "SK_ID_BUREAU",
+      "CREDIT_ACTIVE",
+      "CREDIT_CURRENCY",
+      "DAYS_CREDIT",
+      "CREDIT_DAY_OVERDUE",
+      "DAYS_CREDIT_ENDDATE",
+      "DAYS_ENDDATE_FACT",
+      "AMT_CREDIT_MAX_OVERDUE",
+      "CNT_CREDIT_PROLONG",
+      "AMT_CREDIT_SUM",
+      "AMT_CREDIT_SUM_DEBT",
+      "AMT_CREDIT_SUM_LIMIT",
+      "AMT_CREDIT_SUM_OVERDUE",
+      "CREDIT_TYPE",
+      "DAYS_CREDIT_UPDATE",
+      "AMT_ANNUITY"
+    ],
+    "duplicates_on_id_cols": 0,
+    "missing_top15": [
+      {
+        "index": "AMT_ANNUITY",
+        "n_missing": 1226791,
+        "pct_missing": 71.47
+      },
+      {
+        "index": "AMT_CREDIT_MAX_OVERDUE",
+        "n_missing": 1124488,
+        "pct_missing": 65.51
+      },
+      {
+        "index": "DAYS_ENDDATE_FACT",
+        "n_missing": 633653,
+        "pct_missing": 36.92
+      },
+      {
+        "index": "AMT_CREDIT_SUM_LIMIT",
+        "n_missing": 591780,
+        "pct_missing": 34.48
+      },
+      {
+        "index": "AMT_CREDIT_SUM_DEBT",
+        "n_missing": 257669,
+        "pct_missing": 15.01
+      },
+      {
+        "index": "DAYS_CREDIT_ENDDATE",
+        "n_missing": 105553,
+        "pct_missing": 6.15
+      },
+      {
+        "index": "AMT_CREDIT_SUM",
+        "n_missing": 13,
+        "pct_missing": 0.0
+      }
+    ],
+    "n_cols_with_missing": 7,
+    "categorical_unique": [
+      {
+        "column": "CREDIT_TYPE",
+        "n_unique": 15
+      },
+      {
+        "column": "CREDIT_ACTIVE",
+        "n_unique": 4
+      },
+      {
+        "column": "CREDIT_CURRENCY",
+        "n_unique": 4
+      }
+    ],
+    "numeric_describe_sample": [
+      {
+        "column": "SK_ID_CURR",
+        "count": 1716428.0,
+        "mean": 278214.934,
+        "std": 102938.558,
+        "min": 100001.0,
+        "max": 456255.0
+      },
+      {
+        "column": "SK_ID_BUREAU",
+        "count": 1716428.0,
+        "mean": 5924434.489,
+        "std": 532265.729,
+        "min": 5000000.0,
+        "max": 6843457.0
+      },
+      {
+        "column": "DAYS_CREDIT",
+        "count": 1716428.0,
+        "mean": -1142.108,
+        "std": 795.165,
+        "min": -2922.0,
+        "max": 0.0
+      },
+      {
+        "column": "CREDIT_DAY_OVERDUE",
+        "count": 1716428.0,
+        "mean": 0.818,
+        "std": 36.544,
+        "min": 0.0,
+        "max": 2792.0
+      },
+      {
+        "column": "DAYS_CREDIT_ENDDATE",
+        "count": 1610875.0,
+        "mean": 510.517,
+        "std": 4994.22,
+        "min": -42060.0,
+        "max": 31199.0
+      },
+      {
+        "column": "DAYS_ENDDATE_FACT",
+        "count": 1082775.0,
+        "mean": -1017.437,
+        "std": 714.011,
+        "min": -42023.0,
+        "max": 0.0
+      },
+      {
+        "column": "AMT_CREDIT_MAX_OVERDUE",
+        "count": 591940.0,
+        "mean": 3825.418,
+        "std": 206031.606,
+        "min": 0.0,
+        "max": 115987185.0
+      },
+      {
+        "column": "CNT_CREDIT_PROLONG",
+        "count": 1716428.0,
+        "mean": 0.006,
+        "std": 0.096,
+        "min": 0.0,
+        "max": 9.0
+      },
+      {
+        "column": "AMT_CREDIT_SUM",
+        "count": 1716415.0,
+        "mean": 354994.592,
+        "std": 1149811.344,
+        "min": 0.0,
+        "max": 585000000.0
+      },
+      {
+        "column": "AMT_CREDIT_SUM_DEBT",
+        "count": 1458759.0,
+        "mean": 137085.12,
+        "std": 677401.131,
+        "min": -4705600.32,
+        "max": 170100000.0
+      }
+    ]
+  },
+  {
+    "file": "bureau_balance.csv",
+    "size_mb": 375.6,
+    "shape": {
+      "rows": 27299925,
+      "cols": 3
+    },
+    "memory_mb": 2020.2,
+    "dtypes": {
+      "int64": 2,
+      "object": 1
+    },
+    "id_columns": [
+      "SK_ID_BUREAU"
+    ],
+    "duplicates_total": 0,
+    "n_object_cols": 1,
+    "n_numeric_cols": 2,
+    "columns": [
+      "SK_ID_BUREAU",
+      "MONTHS_BALANCE",
+      "STATUS"
+    ],
+    "duplicates_on_id_cols": 26482530,
+    "missing_top15": [],
+    "n_cols_with_missing": 0,
+    "categorical_unique": [
+      {
+        "column": "STATUS",
+        "n_unique": 8
+      }
+    ],
+    "numeric_describe_sample": [
+      {
+        "column": "SK_ID_BUREAU",
+        "count": 27299925.0,
+        "mean": 6036297.333,
+        "std": 492348.857,
+        "min": 5001709.0,
+        "max": 6842888.0
+      },
+      {
+        "column": "MONTHS_BALANCE",
+        "count": 27299925.0,
+        "mean": -30.742,
+        "std": 23.865,
+        "min": -96.0,
+        "max": 0.0
+      }
+    ]
+  },
+  {
+    "file": "previous_application.csv",
+    "size_mb": 405.0,
+    "shape": {
+      "rows": 1670214,
+      "cols": 37
+    },
+    "memory_mb": 1993.0,
+    "dtypes": {
+      "object": 16,
+      "float64": 15,
+      "int64": 6
+    },
+    "id_columns": [
+      "SK_ID_PREV",
+      "SK_ID_CURR"
+    ],
+    "duplicates_total": 0,
+    "n_object_cols": 16,
+    "n_numeric_cols": 21,
+    "columns": [
+      "SK_ID_PREV",
+      "SK_ID_CURR",
+      "NAME_CONTRACT_TYPE",
+      "AMT_ANNUITY",
+      "AMT_APPLICATION",
+      "AMT_CREDIT",
+      "AMT_DOWN_PAYMENT",
+      "AMT_GOODS_PRICE",
+      "WEEKDAY_APPR_PROCESS_START",
+      "HOUR_APPR_PROCESS_START",
+      "FLAG_LAST_APPL_PER_CONTRACT",
+      "NFLAG_LAST_APPL_IN_DAY",
+      "RATE_DOWN_PAYMENT",
+      "RATE_INTEREST_PRIMARY",
+      "RATE_INTEREST_PRIVILEGED",
+      "NAME_CASH_LOAN_PURPOSE",
+      "NAME_CONTRACT_STATUS",
+      "DAYS_DECISION",
+      "NAME_PAYMENT_TYPE",
+      "CODE_REJECT_REASON",
+      "NAME_TYPE_SUITE",
+      "NAME_CLIENT_TYPE",
+      "NAME_GOODS_CATEGORY",
+      "NAME_PORTFOLIO",
+      "NAME_PRODUCT_TYPE",
+      "CHANNEL_TYPE",
+      "SELLERPLACE_AREA",
+      "NAME_SELLER_INDUSTRY",
+      "CNT_PAYMENT",
+      "NAME_YIELD_GROUP",
+      "PRODUCT_COMBINATION",
+      "DAYS_FIRST_DRAWING",
+      "DAYS_FIRST_DUE",
+      "DAYS_LAST_DUE_1ST_VERSION",
+      "DAYS_LAST_DUE",
+      "DAYS_TERMINATION",
+      "NFLAG_INSURED_ON_APPROVAL"
+    ],
+    "duplicates_on_id_cols": 0,
+    "missing_top15": [
+      {
+        "index": "RATE_INTEREST_PRIVILEGED",
+        "n_missing": 1664263,
+        "pct_missing": 99.64
+      },
+      {
+        "index": "RATE_INTEREST_PRIMARY",
+        "n_missing": 1664263,
+        "pct_missing": 99.64
+      },
+      {
+        "index": "AMT_DOWN_PAYMENT",
+        "n_missing": 895844,
+        "pct_missing": 53.64
+      },
+      {
+        "index": "RATE_DOWN_PAYMENT",
+        "n_missing": 895844,
+        "pct_missing": 53.64
+      },
+      {
+        "index": "NAME_TYPE_SUITE",
+        "n_missing": 820405,
+        "pct_missing": 49.12
+      },
+      {
+        "index": "DAYS_LAST_DUE",
+        "n_missing": 673065,
+        "pct_missing": 40.3
+      },
+      {
+        "index": "DAYS_FIRST_DRAWING",
+        "n_missing": 673065,
+        "pct_missing": 40.3
+      },
+      {
+        "index": "DAYS_FIRST_DUE",
+        "n_missing": 673065,
+        "pct_missing": 40.3
+      },
+      {
+        "index": "DAYS_TERMINATION",
+        "n_missing": 673065,
+        "pct_missing": 40.3
+      },
+      {
+        "index": "NFLAG_INSURED_ON_APPROVAL",
+        "n_missing": 673065,
+        "pct_missing": 40.3
+      },
+      {
+        "index": "DAYS_LAST_DUE_1ST_VERSION",
+        "n_missing": 673065,
+        "pct_missing": 40.3
+      },
+      {
+        "index": "AMT_GOODS_PRICE",
+        "n_missing": 385515,
+        "pct_missing": 23.08
+      },
+      {
+        "index": "AMT_ANNUITY",
+        "n_missing": 372235,
+        "pct_missing": 22.29
+      },
+      {
+        "index": "CNT_PAYMENT",
+        "n_missing": 372230,
+        "pct_missing": 22.29
+      },
+      {
+        "index": "PRODUCT_COMBINATION",
+        "n_missing": 346,
+        "pct_missing": 0.02
+      }
+    ],
+    "n_cols_with_missing": 16,
+    "categorical_unique": [
+      {
+        "column": "NAME_GOODS_CATEGORY",
+        "n_unique": 28
+      },
+      {
+        "column": "NAME_CASH_LOAN_PURPOSE",
+        "n_unique": 25
+      },
+      {
+        "column": "PRODUCT_COMBINATION",
+        "n_unique": 17
+      },
+      {
+        "column": "NAME_SELLER_INDUSTRY",
+        "n_unique": 11
+      },
+      {
+        "column": "CODE_REJECT_REASON",
+        "n_unique": 9
+      },
+      {
+        "column": "CHANNEL_TYPE",
+        "n_unique": 8
+      },
+      {
+        "column": "NAME_TYPE_SUITE",
+        "n_unique": 7
+      },
+      {
+        "column": "WEEKDAY_APPR_PROCESS_START",
+        "n_unique": 7
+      },
+      {
+        "column": "NAME_PORTFOLIO",
+        "n_unique": 5
+      },
+      {
+        "column": "NAME_YIELD_GROUP",
+        "n_unique": 5
+      },
+      {
+        "column": "NAME_CONTRACT_TYPE",
+        "n_unique": 4
+      },
+      {
+        "column": "NAME_PAYMENT_TYPE",
+        "n_unique": 4
+      },
+      {
+        "column": "NAME_CLIENT_TYPE",
+        "n_unique": 4
+      },
+      {
+        "column": "NAME_CONTRACT_STATUS",
+        "n_unique": 4
+      },
+      {
+        "column": "NAME_PRODUCT_TYPE",
+        "n_unique": 3
+      },
+      {
+        "column": "FLAG_LAST_APPL_PER_CONTRACT",
+        "n_unique": 2
+      }
+    ],
+    "numeric_describe_sample": [
+      {
+        "column": "SK_ID_PREV",
+        "count": 1670214.0,
+        "mean": 1923089.135,
+        "std": 532597.959,
+        "min": 1000001.0,
+        "max": 2845382.0
+      },
+      {
+        "column": "SK_ID_CURR",
+        "count": 1670214.0,
+        "mean": 278357.174,
+        "std": 102814.824,
+        "min": 100001.0,
+        "max": 456255.0
+      },
+      {
+        "column": "AMT_ANNUITY",
+        "count": 1297979.0,
+        "mean": 15955.121,
+        "std": 14782.137,
+        "min": 0.0,
+        "max": 418058.145
+      },
+      {
+        "column": "AMT_APPLICATION",
+        "count": 1670214.0,
+        "mean": 175233.86,
+        "std": 292779.762,
+        "min": 0.0,
+        "max": 6905160.0
+      },
+      {
+        "column": "AMT_CREDIT",
+        "count": 1670213.0,
+        "mean": 196114.021,
+        "std": 318574.617,
+        "min": 0.0,
+        "max": 6905160.0
+      },
+      {
+        "column": "AMT_DOWN_PAYMENT",
+        "count": 774370.0,
+        "mean": 6697.402,
+        "std": 20921.495,
+        "min": -0.9,
+        "max": 3060045.0
+      },
+      {
+        "column": "AMT_GOODS_PRICE",
+        "count": 1284699.0,
+        "mean": 227847.279,
+        "std": 315396.558,
+        "min": 0.0,
+        "max": 6905160.0
+      },
+      {
+        "column": "HOUR_APPR_PROCESS_START",
+        "count": 1670214.0,
+        "mean": 12.484,
+        "std": 3.334,
+        "min": 0.0,
+        "max": 23.0
+      },
+      {
+        "column": "NFLAG_LAST_APPL_IN_DAY",
+        "count": 1670214.0,
+        "mean": 0.996,
+        "std": 0.059,
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "column": "RATE_DOWN_PAYMENT",
+        "count": 774370.0,
+        "mean": 0.08,
+        "std": 0.108,
+        "min": -0.0,
+        "max": 1.0
+      }
+    ]
+  },
+  {
+    "file": "POS_CASH_balance.csv",
+    "size_mb": 392.7,
+    "shape": {
+      "rows": 10001358,
+      "cols": 8
+    },
+    "memory_mb": 1192.5,
+    "dtypes": {
+      "int64": 5,
+      "float64": 2,
+      "object": 1
+    },
+    "id_columns": [
+      "SK_ID_PREV",
+      "SK_ID_CURR"
+    ],
+    "duplicates_total": 0,
+    "n_object_cols": 1,
+    "n_numeric_cols": 7,
+    "columns": [
+      "SK_ID_PREV",
+      "SK_ID_CURR",
+      "MONTHS_BALANCE",
+      "CNT_INSTALMENT",
+      "CNT_INSTALMENT_FUTURE",
+      "NAME_CONTRACT_STATUS",
+      "SK_DPD",
+      "SK_DPD_DEF"
+    ],
+    "duplicates_on_id_cols": 9065033,
+    "missing_top15": [
+      {
+        "index": "CNT_INSTALMENT_FUTURE",
+        "n_missing": 26087,
+        "pct_missing": 0.26
+      },
+      {
+        "index": "CNT_INSTALMENT",
+        "n_missing": 26071,
+        "pct_missing": 0.26
+      }
+    ],
+    "n_cols_with_missing": 2,
+    "categorical_unique": [
+      {
+        "column": "NAME_CONTRACT_STATUS",
+        "n_unique": 9
+      }
+    ],
+    "numeric_describe_sample": [
+      {
+        "column": "SK_ID_PREV",
+        "count": 10001358.0,
+        "mean": 1903216.599,
+        "std": 535846.531,
+        "min": 1000001.0,
+        "max": 2843499.0
+      },
+      {
+        "column": "SK_ID_CURR",
+        "count": 10001358.0,
+        "mean": 278403.863,
+        "std": 102763.745,
+        "min": 100001.0,
+        "max": 456255.0
+      },
+      {
+        "column": "MONTHS_BALANCE",
+        "count": 10001358.0,
+        "mean": -35.013,
+        "std": 26.067,
+        "min": -96.0,
+        "max": -1.0
+      },
+      {
+        "column": "CNT_INSTALMENT",
+        "count": 9975287.0,
+        "mean": 17.09,
+        "std": 11.995,
+        "min": 1.0,
+        "max": 92.0
+      },
+      {
+        "column": "CNT_INSTALMENT_FUTURE",
+        "count": 9975271.0,
+        "mean": 10.484,
+        "std": 11.109,
+        "min": 0.0,
+        "max": 85.0
+      },
+      {
+        "column": "SK_DPD",
+        "count": 10001358.0,
+        "mean": 11.607,
+        "std": 132.714,
+        "min": 0.0,
+        "max": 4231.0
+      },
+      {
+        "column": "SK_DPD_DEF",
+        "count": 10001358.0,
+        "mean": 0.654,
+        "std": 32.762,
+        "min": 0.0,
+        "max": 3595.0
+      }
+    ]
+  },
+  {
+    "file": "credit_card_balance.csv",
+    "size_mb": 424.6,
+    "shape": {
+      "rows": 3840312,
+      "cols": 23
+    },
+    "memory_mb": 918.2,
+    "dtypes": {
+      "float64": 15,
+      "int64": 7,
+      "object": 1
+    },
+    "id_columns": [
+      "SK_ID_PREV",
+      "SK_ID_CURR"
+    ],
+    "duplicates_total": 0,
+    "n_object_cols": 1,
+    "n_numeric_cols": 22,
+    "columns": [
+      "SK_ID_PREV",
+      "SK_ID_CURR",
+      "MONTHS_BALANCE",
+      "AMT_BALANCE",
+      "AMT_CREDIT_LIMIT_ACTUAL",
+      "AMT_DRAWINGS_ATM_CURRENT",
+      "AMT_DRAWINGS_CURRENT",
+      "AMT_DRAWINGS_OTHER_CURRENT",
+      "AMT_DRAWINGS_POS_CURRENT",
+      "AMT_INST_MIN_REGULARITY",
+      "AMT_PAYMENT_CURRENT",
+      "AMT_PAYMENT_TOTAL_CURRENT",
+      "AMT_RECEIVABLE_PRINCIPAL",
+      "AMT_RECIVABLE",
+      "AMT_TOTAL_RECEIVABLE",
+      "CNT_DRAWINGS_ATM_CURRENT",
+      "CNT_DRAWINGS_CURRENT",
+      "CNT_DRAWINGS_OTHER_CURRENT",
+      "CNT_DRAWINGS_POS_CURRENT",
+      "CNT_INSTALMENT_MATURE_CUM",
+      "NAME_CONTRACT_STATUS",
+      "SK_DPD",
+      "SK_DPD_DEF"
+    ],
+    "duplicates_on_id_cols": 3736005,
+    "missing_top15": [
+      {
+        "index": "AMT_PAYMENT_CURRENT",
+        "n_missing": 767988,
+        "pct_missing": 20.0
+      },
+      {
+        "index": "AMT_DRAWINGS_ATM_CURRENT",
+        "n_missing": 749816,
+        "pct_missing": 19.52
+      },
+      {
+        "index": "AMT_DRAWINGS_OTHER_CURRENT",
+        "n_missing": 749816,
+        "pct_missing": 19.52
+      },
+      {
+        "index": "AMT_DRAWINGS_POS_CURRENT",
+        "n_missing": 749816,
+        "pct_missing": 19.52
+      },
+      {
+        "index": "CNT_DRAWINGS_ATM_CURRENT",
+        "n_missing": 749816,
+        "pct_missing": 19.52
+      },
+      {
+        "index": "CNT_DRAWINGS_POS_CURRENT",
+        "n_missing": 749816,
+        "pct_missing": 19.52
+      },
+      {
+        "index": "CNT_DRAWINGS_OTHER_CURRENT",
+        "n_missing": 749816,
+        "pct_missing": 19.52
+      },
+      {
+        "index": "AMT_INST_MIN_REGULARITY",
+        "n_missing": 305236,
+        "pct_missing": 7.95
+      },
+      {
+        "index": "CNT_INSTALMENT_MATURE_CUM",
+        "n_missing": 305236,
+        "pct_missing": 7.95
+      }
+    ],
+    "n_cols_with_missing": 9,
+    "categorical_unique": [
+      {
+        "column": "NAME_CONTRACT_STATUS",
+        "n_unique": 7
+      }
+    ],
+    "numeric_describe_sample": [
+      {
+        "column": "SK_ID_PREV",
+        "count": 3840312.0,
+        "mean": 1904503.59,
+        "std": 536469.471,
+        "min": 1000018.0,
+        "max": 2843496.0
+      },
+      {
+        "column": "SK_ID_CURR",
+        "count": 3840312.0,
+        "mean": 278324.207,
+        "std": 102704.475,
+        "min": 100006.0,
+        "max": 456250.0
+      },
+      {
+        "column": "MONTHS_BALANCE",
+        "count": 3840312.0,
+        "mean": -34.522,
+        "std": 26.668,
+        "min": -96.0,
+        "max": -1.0
+      },
+      {
+        "column": "AMT_BALANCE",
+        "count": 3840312.0,
+        "mean": 58300.155,
+        "std": 106307.031,
+        "min": -420250.185,
+        "max": 1505902.185
+      },
+      {
+        "column": "AMT_CREDIT_LIMIT_ACTUAL",
+        "count": 3840312.0,
+        "mean": 153807.957,
+        "std": 165145.7,
+        "min": 0.0,
+        "max": 1350000.0
+      },
+      {
+        "column": "AMT_DRAWINGS_ATM_CURRENT",
+        "count": 3090496.0,
+        "mean": 5961.325,
+        "std": 28225.689,
+        "min": -6827.31,
+        "max": 2115000.0
+      },
+      {
+        "column": "AMT_DRAWINGS_CURRENT",
+        "count": 3840312.0,
+        "mean": 7433.388,
+        "std": 33846.077,
+        "min": -6211.62,
+        "max": 2287098.315
+      },
+      {
+        "column": "AMT_DRAWINGS_OTHER_CURRENT",
+        "count": 3090496.0,
+        "mean": 288.17,
+        "std": 8201.989,
+        "min": 0.0,
+        "max": 1529847.0
+      },
+      {
+        "column": "AMT_DRAWINGS_POS_CURRENT",
+        "count": 3090496.0,
+        "mean": 2968.805,
+        "std": 20796.887,
+        "min": 0.0,
+        "max": 2239274.16
+      },
+      {
+        "column": "AMT_INST_MIN_REGULARITY",
+        "count": 3535076.0,
+        "mean": 3540.204,
+        "std": 5600.154,
+        "min": 0.0,
+        "max": 202882.005
+      }
+    ]
+  },
+  {
+    "file": "installments_payments.csv",
+    "size_mb": 723.1,
+    "shape": {
+      "rows": 13605401,
+      "cols": 8
+    },
+    "memory_mb": 870.7,
+    "dtypes": {
+      "float64": 5,
+      "int64": 3
+    },
+    "id_columns": [
+      "SK_ID_PREV",
+      "SK_ID_CURR"
+    ],
+    "duplicates_total": 0,
+    "n_object_cols": 0,
+    "n_numeric_cols": 8,
+    "columns": [
+      "SK_ID_PREV",
+      "SK_ID_CURR",
+      "NUM_INSTALMENT_VERSION",
+      "NUM_INSTALMENT_NUMBER",
+      "DAYS_INSTALMENT",
+      "DAYS_ENTRY_PAYMENT",
+      "AMT_INSTALMENT",
+      "AMT_PAYMENT"
+    ],
+    "duplicates_on_id_cols": 12607649,
+    "missing_top15": [
+      {
+        "index": "DAYS_ENTRY_PAYMENT",
+        "n_missing": 2905,
+        "pct_missing": 0.02
+      },
+      {
+        "index": "AMT_PAYMENT",
+        "n_missing": 2905,
+        "pct_missing": 0.02
+      }
+    ],
+    "n_cols_with_missing": 2,
+    "categorical_unique": [],
+    "numeric_describe_sample": [
+      {
+        "column": "SK_ID_PREV",
+        "count": 13605401.0,
+        "mean": 1903364.97,
+        "std": 536202.906,
+        "min": 1000001.0,
+        "max": 2843499.0
+      },
+      {
+        "column": "SK_ID_CURR",
+        "count": 13605401.0,
+        "mean": 278444.882,
+        "std": 102718.31,
+        "min": 100001.0,
+        "max": 456255.0
+      },
+      {
+        "column": "NUM_INSTALMENT_VERSION",
+        "count": 13605401.0,
+        "mean": 0.857,
+        "std": 1.035,
+        "min": 0.0,
+        "max": 178.0
+      },
+      {
+        "column": "NUM_INSTALMENT_NUMBER",
+        "count": 13605401.0,
+        "mean": 18.871,
+        "std": 26.664,
+        "min": 1.0,
+        "max": 277.0
+      },
+      {
+        "column": "DAYS_INSTALMENT",
+        "count": 13605401.0,
+        "mean": -1042.27,
+        "std": 800.946,
+        "min": -2922.0,
+        "max": -1.0
+      },
+      {
+        "column": "DAYS_ENTRY_PAYMENT",
+        "count": 13602496.0,
+        "mean": -1051.114,
+        "std": 800.586,
+        "min": -4921.0,
+        "max": -1.0
+      },
+      {
+        "column": "AMT_INSTALMENT",
+        "count": 13605401.0,
+        "mean": 17050.907,
+        "std": 50570.254,
+        "min": 0.0,
+        "max": 3771487.845
+      },
+      {
+        "column": "AMT_PAYMENT",
+        "count": 13602496.0,
+        "mean": 17238.223,
+        "std": 54735.784,
+        "min": 0.0,
+        "max": 3771487.845
+      }
+    ]
+  }
+]
