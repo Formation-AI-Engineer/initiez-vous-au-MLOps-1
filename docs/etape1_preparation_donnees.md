@@ -20,18 +20,19 @@ des variables et les **déséquilibres de classes**.
 
 ### 1.1 Inspection des fichiers — **TERMINÉ**
 - [x] Charger **chaque fichier séparément** et inspecter ses colonnes
-  → rapport : [`outputs/eda/01_inspection_report.md`](../outputs/eda/01_inspection_report.md)
-  → code : [`src/eda/inspection.py`](../src/eda/inspection.py) + runner [`notebook/01_inspection.py`](../notebook/01_inspection.py)
+  → code : [`src/eda/inspection.py`](../src/eda/inspection.py) + notebook [`notebook/01_inspection.ipynb`](../notebook/01_inspection.ipynb)
 - [x] Vérifier les dimensions (`.shape`), les types (`.dtypes`), les statistiques (`.describe()`)
-- [x] Identifier les **valeurs manquantes** par colonne (top 15 par table dans le rapport)
+- [x] Identifier les **valeurs manquantes** par colonne (top 15 par table dans le notebook)
 - [x] Identifier les **doublons** (**0 doublons** de lignes identiques sur toutes les tables ; les "doublons sur ID" des tables longitudinales sont **attendus**)
 - [x] Identifier les **colonnes clés** pour les jointures : `SK_ID_CURR` (client), `SK_ID_BUREAU` (crédit bureau), `SK_ID_PREV` (prêt antérieur)
 - [ ] Distinguer variables numériques / catégorielles **nominales** / catégorielles **ordinales**
   → Numériques et nominales identifiées par `dtypes`. **L'ordinalité** (ex. `REGION_RATING_CLIENT`, `NAME_EDUCATION_TYPE`) demande une expertise métier → traité au moment de l'encodage en **1.4**.
 
-### 1.2 Analyse de la variable cible et du déséquilibre
-- [ ] Visualiser la **distribution de la classe cible**
-- [ ] Documenter le taux de déséquilibre (prérequis enjeux métiers)
+### 1.2 Analyse de la variable cible et du déséquilibre — **TERMINÉ**
+- [x] Visualiser la **distribution de la classe cible**
+  → notebook : [`notebook/02_target_analysis.ipynb`](../notebook/02_target_analysis.ipynb)
+- [x] Documenter le taux de déséquilibre (prérequis enjeux métiers)
+  → **~8.1 % de défauts** (TARGET=1) sur 307 511 clients, soit un ratio ≈ **11 pour 1**. Implications (métrique métier, stratification, class weights/SMOTE, StratifiedKFold) documentées dans la synthèse du notebook.
 
 ### 1.3 Nettoyage
 - [ ] Traiter les valeurs manquantes :

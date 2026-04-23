@@ -33,10 +33,9 @@ uv run mlflow ui              # UI de tracking (http://localhost:5000)
 
 ```
 ├── data/               # Dataset Home Credit (non versionné)
-├── docs/               # Fiche de tâches, contexte, notes techniques
+├── docs/               # Fiche de tâches, contexte, conventions, notes techniques
 ├── notebook/           # Notebooks Jupyter (EDA, feature engineering, modélisation)
-├── outputs/            # Figures, exports de résultats
-├── src/                # Modules Python réutilisables (download, features, training)
+├── src/                # Modules Python réutilisables (inspection, preprocessing, modeling)
 ├── mlruns/             # Artefacts MLflow (non versionné)
 ├── .env.example        # Template des variables d'environnement
 ├── pyproject.toml      # Config projet et dépendances
@@ -65,4 +64,4 @@ Joinures via `SK_ID_CURR` (client), `SK_ID_BUREAU`, `SK_ID_PREV`.
 - **Interprétabilité** : SHAP requis (global + local) pour un chargé d'études.
 - **MLOps** : MLflow tracking + registry + serving.
 
-Voir [`docs/contexte_general.md`](docs/contexte_general.md) et [`docs/fiche_taches_projet6.md`](docs/fiche_taches_projet6.md) pour le détail.
+Voir [`docs/contexte_general.md`](docs/contexte_general.md) et [`docs/fiche_taches_projet6.md`](docs/fiche_taches_projet6.md) pour le détail, et [`docs/conventions.md`](docs/conventions.md) pour l'organisation du code (notebooks vs `src/`).
