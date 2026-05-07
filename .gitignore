@@ -43,6 +43,7 @@ mlflow.db
 # Données volumineuses (on versionne juste la structure)
 data/*.csv
 data/*.zip
+data/processed/
 !data/.gitkeep
 
 # Mission file (brouillon)

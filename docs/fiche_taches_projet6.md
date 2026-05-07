@@ -24,7 +24,7 @@
 | Données brutes dans `data/` | 0 | [x] |
 | Premier commit git | 0 | [ ] |
 | Notebook EDA | 1 | [ ] |
-| Notebook nettoyage / fusion / encodage / features | 1 | [ ] |
+| Notebook nettoyage / fusion / encodage / features | 1 | [~] (1.3 fait, 1.4-1.7 à venir) |
 | Dataset préparé (parquet dans `data/processed/`) | 1 | [ ] |
 | Modules `src/features/` (code réutilisable pour la pipeline) | 1 | [ ] |
 | Tracking MLflow opérationnel + capture UI | 2 | [ ] |
