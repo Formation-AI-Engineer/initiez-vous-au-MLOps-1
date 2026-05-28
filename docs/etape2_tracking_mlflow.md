@@ -16,47 +16,41 @@ Mettre en place un **tracking systématique** des expérimentations de modélisa
 ## Tâches
 
 ### 2.1 Configuration MLflow
-- [ ] Vérifier l'installation : `uv run mlflow --version`
-- [ ] Définir la tracking URI (fichier local dans un premier temps) :
+- [x] Vérifier l'installation : `uv run mlflow --version`
+- [x] Définir la tracking URI — **SQLite retenu** (le backend filesystem `./mlruns` est déprécié depuis février 2026) :
   ```python
-  mlflow.set_tracking_uri("./mlruns")
+  mlflow.set_tracking_uri(f"sqlite:///{ROOT}/mlflow.db")
   ```
-- [ ] (Option) Variable d'env `MLFLOW_TRACKING_URI` dans `.env`
-- [ ] S'assurer que `.gitignore` exclut `mlruns/` et `mlartifacts/`
+  Voir section *Backend de tracking* plus bas pour la justification.
+- [ ] *(Option non retenue)* Variable d'env `MLFLOW_TRACKING_URI` dans `.env` — pas de `.env` pour l'instant, l'URI est passée explicitement via `setup_mlflow(...)` dans les notebooks.
+- [x] `.gitignore` exclut `mlruns/`, `mlartifacts/` et `mlflow.db`
 
 ### 2.2 Création de l'experiment
-- [ ] `mlflow.set_experiment("home-credit-scoring")`
-- [ ] Structurer les sous-experiments par phase si utile (`baseline`, `multi-algos`, `optim-metier`)
+- [x] `mlflow.set_experiment("home-credit-scoring")` (centralisé dans `setup_mlflow()`)
+- [ ] *(Option non retenue pour l'instant)* Sous-experiments par phase (`baseline`, `multi-algos`, `optim-metier`) — on s'appuie plutôt sur les tags (`model_family`, `extra_tags={'phase': ...}`) et la convention de run name. À reconsidérer si l'experiment unique devient illisible.
 
 ### 2.3 Intégration dans le notebook d'entraînement
-- [ ] Wrapper d'entraînement :
-  ```python
-  with mlflow.start_run(run_name="lgbm_baseline"):
-      mlflow.log_params({...})
-      # ... fit ...
-      mlflow.log_metrics({...})
-      mlflow.lightgbm.log_model(model, "model", signature=signature)
-  ```
-- [ ] Logger **systématiquement** :
-  - [ ] **Params** : hyperparamètres modèle, stratégie CV, random_state, stratégie d'équilibrage
-  - [ ] **Metrics** : AUC (train + val + OOF), accuracy, recall classe 1, F1, **score métier** (fonction définie dès l'étape 3.1)
-  - [ ] **Artefacts** : matrice de confusion, courbe ROC, PR, courbe coût/seuil, feature importance
-  - [ ] **Modèle** : `mlflow.sklearn.log_model` ou `mlflow.lightgbm.log_model` selon l'algo
-  - [ ] **Signature** (`mlflow.models.infer_signature`) : schéma des features d'entrée
-  - [ ] **Tags** : version du dataset (hash ou date), git commit, user
-- [ ] (Option) `mlflow.autolog()` pour un modèle compatible, afin de voir ce qu'il capte automatiquement
+- [x] Wrapper d'entraînement — implémenté dans `src/tracking/mlflow_utils.py::start_run` (context manager) ; utilisé dans `notebook/04_mlflow_setup.ipynb` (smoke test baseline LightGBM).
+- [x] Logging systématique validé sur le smoke test :
+  - [x] **Params** : `n_estimators`, `learning_rate`, `num_leaves`, `class_weight`, `random_state`, `n_jobs`, `verbose` (la stratégie CV viendra en étape 3 quand on introduira la validation croisée)
+  - [x] **Metrics** : `train_auc`, `val_auc`, `val_accuracy`, `val_recall_pos`, `val_f1`, `val_metier_cost` (AUC OOF en étape 3 avec CV)
+  - [x] **Artefacts** : `val_confusion_matrix.png`, `val_roc_curve.png`, `val_pr_curve.png`, `val_classification_report.json`, `feature_importance.png` + `feature_importance.csv` (courbe coût/seuil = étape 4)
+  - [x] **Modèle** : `mlflow.lightgbm.log_model(model, name="model", ...)` (note : `artifact_path` est déprécié depuis MLflow 2.20, utiliser `name`)
+  - [x] **Signature** : `infer_signature(...)` après cast `int → float64` (sinon MLflow refuse les NaN à l'inférence)
+  - [x] **Tags obligatoires** injectés par `start_run` : `git_commit` (avec suffixe `-dirty`), `dataset_version` (sha256 court), `model_family`
+- [ ] *(Option non retenue)* `mlflow.autolog()` — on préfère le logging explicite via les helpers pour garder le contrôle des noms d'artefacts et métriques.
 
 ### 2.4 UI MLflow
-- [ ] Lancer l'UI : `uv run mlflow ui` (par défaut sur `http://localhost:5000`)
-- [ ] Vérifier l'affichage des runs
-- [ ] Tester les **comparaisons** : sélection de plusieurs runs → vue parallèle des metrics
-- [ ] **Capture d'écran** à sauvegarder dans `outputs/mlflow_ui.png`
+- [x] Lancer l'UI : `uv run mlflow ui --backend-store-uri sqlite:///mlflow.db` (par défaut sur `http://localhost:5000`)
+- [x] Vérifier l'affichage des runs (1 run baseline visible : `lgbm_baseline_v1`)
+- [x] Tester les **comparaisons** — à refaire dès qu'on aura ≥ 2 runs en étape 3
+- [ ] **Capture d'écran** à sauvegarder dans `outputs/mlflow_ui.png` — **reste à faire** (dossier `outputs/` vide actuellement)
 
 ### 2.5 Convention de nommage
-- [ ] Documenter dans ce fichier (ou dans le notebook) :
-  - Noms de runs : `{algo}_{strategy}_{feature_version}` (ex. `lgbm_classweight_v1`)
-  - Tags obligatoires : `git_commit`, `dataset_version`, `model_family`
-  - Attention à ne **pas** dumper de gros pickles (`log_artifact` avec retenue)
+- [x] Documentée dans la section *Convention de nommage des runs* plus bas :
+  - Format `{algo}_{strategy}_{feature_version}` (ex. `lgbm_classweight_v1`)
+  - Tags obligatoires `git_commit`, `dataset_version`, `model_family`
+  - Règles de bon usage sur la volumétrie des artefacts
 
 ## Points de vigilance
 - **Toujours** lancer MLflow depuis le `.venv` du projet (conflits de versions sinon).

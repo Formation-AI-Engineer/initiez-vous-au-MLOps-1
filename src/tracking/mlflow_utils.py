@@ -3,13 +3,15 @@
 Module réutilisable depuis tous les notebooks et scripts d'entraînement.
 Centralise :
 
-1. La configuration de la tracking URI (fichier local `./mlruns` par défaut)
+1. La configuration de la tracking URI (SQLite par défaut)
 2. La création / récupération de l'experiment `home-credit-scoring`
 3. Un context manager `start_run` qui ajoute automatiquement les tags
    obligatoires (`git_commit`, `dataset_version`, `model_family`)
 4. Les fonctions de logging d'artefacts standards (confusion matrix, ROC,
    precision-recall, feature importance, classification report)
-5. Un score métier provisoire (à raffiner en étape 4 — optimisation du seuil)
+
+Le score métier (`business_cost`) est défini dans `src/modeling/metrics.py`
+(logique métier, pas tracking).
 
 Convention de nommage des runs : `{algo}_{strategy}_{feature_version}`
 (ex. `lgbm_classweight_v1`, `logreg_smote_v1`).
@@ -42,14 +44,6 @@ from sklearn.metrics import (
 
 DEFAULT_TRACKING_URI: str = "sqlite:///mlflow.db"
 DEFAULT_EXPERIMENT_NAME: str = "home-credit-scoring"
-
-# Coût métier provisoire : un faux négatif (accepter un mauvais client qui
-# fait défaut) coûte beaucoup plus cher qu'un faux positif (refuser un bon
-# client = manque à gagner sur les intérêts). Ratio 10:1 est un point de
-# départ raisonnable ; l'étape 4 calibrera précisément à partir des données
-# financières Home Credit (taux d'intérêt, perte en cas de défaut).
-DEFAULT_FN_COST: float = 10.0
-DEFAULT_FP_COST: float = 1.0
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -156,29 +150,6 @@ def start_run(
         tags.update(extra_tags)
     with mlflow.start_run(run_name=run_name, tags=tags) as run:
         yield run
-
-
-# ─────────────────────────────────────────────────────────────────────────────
-# Score métier (placeholder, raffiné en étape 4)
-# ─────────────────────────────────────────────────────────────────────────────
-
-
-def metier_cost(
-    y_true: np.ndarray,
-    y_pred: np.ndarray,
-    fn_cost: float = DEFAULT_FN_COST,
-    fp_cost: float = DEFAULT_FP_COST,
-) -> float:
-    """Coût métier normalisé : `(fn_cost * FN + fp_cost * FP) / n`.
-
-    Plus c'est bas, mieux c'est. Le seuil de classification est implicite
-    dans `y_pred` (binaire 0/1). L'étape 4 optimise ce seuil et raffine
-    les coefficients.
-    """
-    y_true = np.asarray(y_true).astype(int)
-    y_pred = np.asarray(y_pred).astype(int)
-    tn, fp, fn, tp = confusion_matrix(y_true, y_pred, labels=[0, 1]).ravel()
-    return float((fn_cost * fn + fp_cost * fp) / len(y_true))
 
 
 # ─────────────────────────────────────────────────────────────────────────────

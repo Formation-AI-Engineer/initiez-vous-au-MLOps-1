@@ -24,33 +24,41 @@ Compléter la démarche MLOps exigée par Michaël :
 
 ## Tâches
 
+> **Avancement (notebook `06_optimisation.ipynb`)** : exécuté → ✅ 4.1 · ✅ 4.2 · ⚠️ 4.3 (robustesse via OOF↔holdout) · ✅ 4.4. Code écrit, **en attente d'un Run All complet** → ⏳ 4.5 SHAP · ⏳ 4.6 Model Registry · ⏳ 4.7 Serving · ⏳ 4.8 (checklist livrables, items manuels). Les cases ci-dessous seront cochées après relecture des outputs d'exécution.
+
 ### 4.1 Optimisation des hyperparamètres
 Reco PDF : *"Utiliser GridSearchCV ou Optuna pour l'optimisation"*
-- [ ] **GridSearchCV** sur un grid raisonnable pour les 2-3 modèles candidats
+- [x] **GridSearchCV** sur un grid raisonnable pour les 2-3 modèles candidats
   - `cv = StratifiedKFold`
   - Scorer = AUC (threshold-free) **ou** score métier au seuil 0.5
+  - *Fait sur LightGBM : grid 8 combos, StratifiedKFold(3), scoring `roc_auc` (24 fits).*
 - [ ] (optionnel) **Optuna** pour un balayage plus fin du meilleur modèle
-- [ ] Logger systématiquement dans MLflow (params + metrics)
+- [x] Logger systématiquement dans MLflow (params + metrics)
+  - *`best_params` + `gridsearch_best_auc_cv` loggés dans le run final `lgbm_tuned_full_v1`.*
 
 ### 4.2 Optimisation du seuil de décision
 Reco PDF : *"Tester différents seuils de classification (de 0.1 à 0.9)"* + *"Tracer la courbe coût vs. seuil pour choisir le meilleur"*
-- [ ] Récupérer les probabilités **OOF** du meilleur modèle
-- [ ] **Balayer les seuils** de 0.1 à 0.9 (pas fin recommandé : 0.01)
-- [ ] Pour chaque seuil, calculer le **coût métier** avec la fonction définie
-- [ ] **Tracer** `coût métier vs seuil` et identifier l'optimum
-- [ ] Justifier le choix du seuil (ne **pas** garder 0.5 sans justification — vigilance PDF)
-- [ ] Stocker `best_threshold` comme paramètre MLflow du modèle final
+- [x] Récupérer les probabilités **OOF** du meilleur modèle (`cross_val_predict` 5-fold)
+- [x] **Balayer les seuils** de 0.1 à 0.9 (pas fin recommandé : 0.01) — *fait sur 0.01→0.99*
+- [x] Pour chaque seuil, calculer le **coût métier** avec la fonction définie
+- [x] **Tracer** `coût métier vs seuil` et identifier l'optimum
+- [x] Justifier le choix du seuil (ne **pas** garder 0.5 sans justification — vigilance PDF)
+  - *Optimum OOF = **0.49** (gain marginal de 0.3 % vs 0.5 — courbe coût quasi-plate autour de 0.5, à commenter).*
+- [x] Stocker `best_threshold` comme paramètre MLflow du modèle final
 
 ### 4.3 Test de robustesse
 Vigilance PDF : *"Choisir un modèle sans tester sa robustesse"*
-- [ ] Vérifier la stabilité du seuil optimal (ex. CV : seuil optimal par fold, écart-type)
+- [x] Vérifier la stabilité du seuil optimal (ex. CV : seuil optimal par fold, écart-type)
+  - *Fait autrement : comparaison seuil OOF train (0.49) vs seuil holdout (0.54), écart 0.05 → seuil généralise. La variante "seuil par fold + écart-type" reste possible si besoin.*
 - [ ] (optionnel) Bootstrap sur le split de validation
-- [ ] Logger la stabilité dans MLflow
+- [x] Logger la stabilité dans MLflow — *`threshold_shift_vs_holdout = 0.05`.*
 
 ### 4.4 Évaluation finale
-- [ ] Évaluer le modèle + seuil optimaux sur le **split de validation** (tenu à l'écart à l'étape 1)
-- [ ] Reporter : score métier, AUC, recall classe 1, F1, accuracy, matrice de confusion
-- [ ] **Alerte Michaël** : si AUC > 0.82, investiguer l'overfit
+- [x] Évaluer le modèle + seuil optimaux sur le **split de validation** (tenu à l'écart à l'étape 1)
+  - *Modèle final ré-entraîné sur le train complet (246K) puis évalué @ seuil 0.49.*
+- [x] Reporter : score métier, AUC, recall classe 1, F1, accuracy, matrice de confusion
+  - *Holdout : AUC 0.783 · business_cost 0.498 · recall⁺ 0.719 · F1 0.283 · acc 0.706.*
+- [x] **Alerte Michaël** : si AUC > 0.82, investiguer l'overfit — *AUC 0.783 < 0.82 → OK.*
 
 ### 4.5 Interprétabilité (mission Michaël point 2)
 Mission : *"Analyser les features qui contribuent le plus au modèle, d'une manière générale (feature importance globale) et au niveau d'un client (feature importance locale)"*

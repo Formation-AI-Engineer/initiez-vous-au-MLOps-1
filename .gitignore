@@ -37,6 +37,10 @@ mlruns/
 mlartifacts/
 mlflow.db
 
+# Artefacts modèle (checkpoint joblib) et sorties (figures SHAP, payloads serving)
+models/
+outputs/
+
 # Archives
 *.zip
 
